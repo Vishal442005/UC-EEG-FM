@@ -13,7 +13,7 @@ from concurrent.futures import ThreadPoolExecutor, as_completed
 import boto3
 import botocore
 
-BASE_DIR = r"E:\All EEG\Raw_Datasets"
+BASE_DIR = os.environ.get("EEG_RAW_DIR", os.path.join(os.path.dirname(os.path.abspath(__file__)), "Raw_Datasets"))
 os.makedirs(BASE_DIR, exist_ok=True)
 
 s3 = boto3.client('s3', config=botocore.config.Config(signature_version=botocore.UNSIGNED))

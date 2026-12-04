@@ -18,9 +18,9 @@ from concurrent.futures import ProcessPoolExecutor, as_completed
 
 mne.set_log_level('ERROR')
 
-BASE_DIR = r"E:\All EEG"
-RAW_DIR = os.path.join(BASE_DIR, "Raw_Datasets")
-OUT_DIR = os.path.join(BASE_DIR, "Processed_Features")
+BASE_DIR = os.environ.get("EEG_BASE_DIR", os.path.dirname(os.path.abspath(__file__)))
+RAW_DIR = os.environ.get("EEG_RAW_DIR", os.path.join(BASE_DIR, "Raw_Datasets"))
+OUT_DIR = os.environ.get("EEG_DATA_DIR", os.path.join(BASE_DIR, "Processed_Features"))
 os.makedirs(OUT_DIR, exist_ok=True)
 
 # Standard Frequency Bands

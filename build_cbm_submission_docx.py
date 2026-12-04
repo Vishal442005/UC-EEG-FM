@@ -150,8 +150,7 @@ def insert_template_equation(doc, eq_index):
     Falls back to add_display_equation if template is unavailable.
     """
     tpl_paths = [
-        r"E:\All EEG\template_equations.docx",
-        r"C:\Users\Visha\.gemini\antigravity\brain\a487a487-156f-4781-ba99-0b2ec1ba776a\.user_uploaded\media_1794813514514_e05b6cf9.docx"
+        os.path.join(BASE_DIR, "template_equations.docx"),
     ]
     tpl_doc = None
     for p in tpl_paths:
