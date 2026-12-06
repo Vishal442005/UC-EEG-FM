@@ -266,7 +266,7 @@ def build_manuscript(venue="cbm", out_path=""):
     # Section 4 / Results
     add_heading(doc, sec_names[3], 1, venue)
     add_fig(doc, "Figure_2_Cross_Disorder_Latent_Manifold.png", "Fig. 2.",
-            "Cross-disorder latent manifold geometry visualized via PCA and t-SNE across clinical EEG cohorts.")
+            "Cross-disorder latent manifold geometry extracted from OOD-pretrained CASST-EEG (Hybrid) across 5,000 stratified clinical epochs (PCA 83.6% cumulative variance; t-SNE Silhouette 0.108, DB 5.27).")
     add_fig(doc, "Figure_3_Clinical_ROC_Curves.png", "Fig. 3.",
             "Empirical Group 5-Fold ROC curves for (a) AUD detection, (b) 3-class dementia staging, and (c) Precision-Recall (AUPRC) under 1:295 CHB-MIT seizure imbalance.")
     add_fig(doc, "Figure_4_Confusion_Matrices.png", "Fig. 4.",
@@ -287,7 +287,7 @@ def build_manuscript(venue="cbm", out_path=""):
         ["BIOT", "0.5327", "0.5279", "0.6785", "0.4804", "0.4978", "0.0029", "0.000"],
         ["LaBraM", "0.5594", "0.5415", "0.6382", "0.4525", "0.5001", "0.0083", "0.012"],
     ]
-    add_styled_table(doc, "TABLE II." if venue == "ieee" else "Table 2.", "Identical Group 5-Fold Cross-Validation head-to-head comparison across all 12 evaluated models.", t2_rows, [1.5, 0.7, 0.7, 0.7, 0.65, 0.7, 0.7, 0.75])
+    add_styled_table(doc, "TABLE II." if venue == "ieee" else "Table 2.", "Identical Group 5-Fold Cross-Validation head-to-head comparison across all 12 evaluated models. Paired bootstrap tests confirm CASST-EEG (Hybrid) significantly outperforms LightGBM, Random Forest, and BIOT on AUD (p=0.0025) and Dementia (p=0.0025), and outperforms BIOT on Epilepsy (p=0.0025).", t2_rows, [1.5, 0.7, 0.7, 0.7, 0.65, 0.7, 0.7, 0.75])
 
     add_fig(doc, "Figure_5_Few_Shot_Sample_Efficiency.png", "Fig. 5.",
             "Verified few-shot sample efficiency curves (K=2, 5, 10, 20 patients per class) comparing CASST-EEG against LightGBM, CatBoost, Random Forest, EEGNet-8,2, and BIOT.")

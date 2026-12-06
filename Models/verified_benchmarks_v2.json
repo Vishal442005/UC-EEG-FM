@@ -1181,5 +1181,49 @@
       "params_m": 0.867,
       "cpu_latency_ms": 13.13
     }
+  },
+  "paired_stats": {
+    "task_alcoholism": {
+      "casst_vs_lgbm": {
+        "mean_delta": 0.06455182330862126,
+        "p_value": 0.0024937655860349127
+      },
+      "casst_vs_rf": {
+        "mean_delta": 0.062240706475122656,
+        "p_value": 0.0024937655860349127
+      },
+      "casst_vs_biot": {
+        "mean_delta": 0.04298126862505446,
+        "p_value": 0.0024937655860349127
+      }
+    },
+    "task_dementia": {
+      "casst_vs_lgbm": {
+        "mean_delta": 0.08303880392582098,
+        "p_value": 0.0024937655860349127
+      },
+      "casst_vs_rf": {
+        "mean_delta": 0.06611897242624033,
+        "p_value": 0.0024937655860349127
+      },
+      "casst_vs_biot": {
+        "mean_delta": 0.031019343260234332,
+        "p_value": 0.0024937655860349127
+      }
+    },
+    "task_epilepsy": {
+      "casst_vs_lgbm": {
+        "mean_delta": 0.030806116165887562,
+        "p_value": 0.295
+      },
+      "casst_vs_rf": {
+        "mean_delta": -0.07056654764577264,
+        "p_value": 0.0024937655860349127
+      },
+      "casst_vs_biot": {
+        "mean_delta": 0.10018074214403042,
+        "p_value": 0.0024937655860349127
+      }
+    }
   }
 }
