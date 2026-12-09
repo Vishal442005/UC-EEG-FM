@@ -252,7 +252,7 @@ def build_manuscript(venue="cbm", out_path=""):
         add_eq(doc, eq_i)
 
     add_fig(doc, "Figure_1_Master_Architecture.png", "Fig. 1.",
-            "CASST-EEG end-to-end architecture and verified evaluation summary. (a) Four-stage pipeline showing real clinical 4.0s EEG recordings (AUD sub-008, AD sub-001, and CHB-MIT chb01 ictal), dual-stream tokenization combining multi-scale 1D convolutional raw temporal patches with 14 spectral-complexity tokens computed from empirical Welch PSD spectra, the 0.64M-parameter Pre-LN Transformer encoder, and strict out-of-domain self-supervised pre-training. (b) Verified Group 5-Fold CV holdout comparison and AD vs. CN few-shot scaling (K=2 to 20 patients).")
+            "CASST-EEG four-stage architecture and self-supervised pre-training pipeline rendered with authentic cohort data: (1) real clinical 4.0s EEG recordings (AUD sub-008, AD sub-001, and CHB-MIT chb01 ictal); (2) dual-stream tokenization combining a real 16-channel canonical EEG raster sliced into 8 convolutional patches with 14 spectral-complexity tokens from empirical Welch PSD spectra; (3) the 0.64M-parameter Pre-LN Transformer encoder showing the real 23x23 token affinity matrix and pooled 128-D representation h_L; and (4) strict out-of-domain SSL via 20% token-level masked reconstruction and cross-subject InfoNCE alignment on S^63.")
 
     # Section 3 / Protocol
     add_heading(doc, sec_names[2], 1, venue)
