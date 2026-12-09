@@ -252,7 +252,7 @@ def build_manuscript(venue="cbm", out_path=""):
         add_eq(doc, eq_i)
 
     add_fig(doc, "Figure_1_Master_Architecture.png", "Fig. 1.",
-            "CASST-EEG dual-stream spectral-temporal architecture, strict OOD self-supervised pre-training with Group 5-Fold subject holdout, and cross-disorder clinical evaluation.")
+            "CASST-EEG end-to-end architecture and verified evaluation summary. (a) Four-stage pipeline showing real clinical 4.0s EEG recordings (AUD sub-008, AD sub-001, and CHB-MIT chb01 ictal), dual-stream tokenization combining multi-scale 1D convolutional raw temporal patches with 14 spectral-complexity tokens computed from empirical Welch PSD spectra, the 0.64M-parameter Pre-LN Transformer encoder, and strict out-of-domain self-supervised pre-training. (b) Verified Group 5-Fold CV holdout comparison and AD vs. CN few-shot scaling (K=2 to 20 patients).")
 
     # Section 3 / Protocol
     add_heading(doc, sec_names[2], 1, venue)
@@ -296,7 +296,7 @@ def build_manuscript(venue="cbm", out_path=""):
     add_fig(doc, "Figure_7_Topographical_Scalp_Activation_Maps.png", "Fig. 7.",
             "Topographical scalp activation maps illustrating posterior alpha attenuation in Alzheimer's disease and frontal fast-wave hyperarousal in AUD.")
     add_fig(doc, "Figure_8_Cross_Disorder_Neurobiology_and_Connectomes.png", "Fig. 8.",
-            "Cross-disorder neurobiological circuit mechanisms, spectral shift profiles, imbalance-aware seizure telemetry, and verified transfer boundaries on S^63.")
+            "Empirical cross-disorder spectral-temporal signatures and verified transfer summary. Real normalized Welch PSD profiles for (a) Alzheimer's disease (ds004504 sub-001 vs. control sub-037, showing posterior alpha attenuation) and (b) Alcohol Use Disorder (ds005907 sub-008 vs. control sub-001); (c) real CHB-MIT chb01 8.0s interictal-to-ictal EEG transition; and (d) verified Group 5-Fold epilepsy balanced accuracy alongside strict zero-shot vs. few-shot AD transfer.")
     add_fig(doc, "Figure_9_Clinical_Decision_Support_System.png", "Fig. 9.",
             "Real-time clinical decision support telemetry interface and multi-patient probability monitoring.")
 
